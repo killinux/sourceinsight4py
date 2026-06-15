@@ -1,0 +1,14 @@
+# 工具生成的产物
+callgraph.html
+*.dot
+*.svg
+graph.html
+graph.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.DS_Store
